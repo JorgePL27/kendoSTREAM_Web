@@ -16,6 +16,15 @@
                false -> solo en la página de noticias.
    ============================================================ */
 window.KS_NOTICIAS = [
+    {
+    fecha: "2026-12-15",
+    tipo: "novedad",
+    titulo: "KendoSTREAM 2.2: Analizador, Organizador rehecho y temas Invierno y Navidad",
+    resumen: "La nueva versión trae el Analizador de resultados, un Organizador de campeonatos rehecho para varios shiaijos y varias competiciones, y dos diseños de temporada: Invierno, con efecto de nieve sobre el combate, y Navidad, con luces que parpadean. Ya disponible para descargar.",
+    enlace: "novedades.html",
+    textoEnlace: "Ver todos los cambios",
+    portada: true
+  },
   {
     fecha: "2026-10-25",
     tipo: "novedad",

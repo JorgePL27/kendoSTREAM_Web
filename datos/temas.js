@@ -57,25 +57,45 @@ window.KS_TEMAS = [
     autor: "KendoSTREAM",
     desde: "1.3"
   },
-  {
+    {
     nombre: "Otoño",
     etiqueta: "Temporada",
-    descripcion: "Estilo de naranjas y hojas caidas perfectos para la temporada.",
-    imagen: "assets/img/comparativa-otoño.jpg",
-    incluido: false,
-    descarga: "descargas/temas/otono.zip",
+    descripcion: "Hojas de arce en naranjas y rojos.",
+    imagen: "assets/img/comparativa-otono.jpg",
+    incluido: true,
+    descarga: "",
     autor: "KendoSTREAM",
     desde: "2.1"
   },
   {
     nombre: "Halloween",
     etiqueta: "Temporada",
-    descripcion: "Diseño con tonos naranja y negro, ideal para competiciones temáticas.",
+    descripcion: "Calabazas, telarañas y murciélagos en morado y naranja.",
     imagen: "assets/img/comparativa-halloween.jpg",
-    incluido: false,
-    descarga: "descargas/temas/halloween.zip",
+    incluido: true,
+    descarga: "",
     autor: "KendoSTREAM",
     desde: "2.1"
+  },
+  {
+    nombre: "Invierno",
+    etiqueta: "Temporada · con nieve",
+    descripcion: "Azul glacial con cristales de nieve y escarcha. Incluye un efecto de nieve cayendo sobre el combate, y el lado Rojo va en rojo oscuro para distinguirse siempre.",
+    imagen: "assets/img/comparativa-invierno.jpg",
+    incluido: true,
+    descarga: "",
+    autor: "KendoSTREAM",
+    desde: "2.2"
+  },
+  {
+    nombre: "Navidad",
+    etiqueta: "Temporada",
+    descripcion: "Neón rojo y verde con árboles y regalos, y luces que parpadean de forma sutil.",
+    imagen: "assets/img/comparativa-navidad.jpg",
+    incluido: true,
+    descarga: "",
+    autor: "KendoSTREAM",
+    desde: "2.2"
   }
   // Ejemplo de un tema descargable aparte.
   // Ejemplo de un tema descargable aparte. Para usarlo: pon una coma tras la
